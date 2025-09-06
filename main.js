@@ -48,7 +48,9 @@ function calculateGrade() {
     } else {
         letterGrade = 'F';
     }
-    
+
+
+   alert("Grade Report: \n" + "Final Grade: " + letterGrade + "." + "\nCheck the console for detailed report.");
     console.log("Grade Report");
     console.log("Mathematics: " + scores[0]);
     console.log("English: " + scores[1]);
@@ -59,3 +61,4 @@ function calculateGrade() {
     console.log("Average Score: " + average.toFixed(1) + "%");
     console.log("Final Grade: " + letterGrade);
 }
+
